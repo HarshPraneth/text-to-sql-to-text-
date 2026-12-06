@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-openai
+langchain-huggingface
+python-dotenv
+sqlalchemy
+huggingface-hub
+ipykernel
+nbclient
+nbformat
